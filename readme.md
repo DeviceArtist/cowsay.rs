@@ -9,5 +9,5 @@ cargo build --release
 or use other ascii
 
 ```
-./cowsay hello -F pig.txt
+./cowsay hello -a ./ascii/pig
 ```
